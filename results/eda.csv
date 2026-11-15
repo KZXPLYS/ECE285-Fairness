@@ -1,0 +1,3 @@
+age_group,total_samples,positive_samples,subscription_rate,negative_samples
+40 or older,21849,2448,0.1120417410407799,19401
+Under 40,23362,2841,0.12160773906343635,20521
