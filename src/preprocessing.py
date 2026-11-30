@@ -65,7 +65,7 @@ def explore_data(df):
     return summary
 
 
-def split_data(df):
+def split_data(df, random_state=RANDOM_STATE, verbose=True):
     """Create stratified train, validation, and test sets."""
 
     # Stratify by both age group and outcome
@@ -76,7 +76,7 @@ def split_data(df):
     train, temp = train_test_split(
         df,
         test_size=0.4,
-        random_state=RANDOM_STATE,
+        random_state=random_state,
         stratify=stratify_labels
     )
 
@@ -87,19 +87,20 @@ def split_data(df):
     val, test = train_test_split(
         temp,
         test_size=0.5,
-        random_state=RANDOM_STATE,
+        random_state=random_state,
         stratify=temp_labels
     )
 
-    print("\n" + "=" * 60)
-    print("DATA SPLIT")
-    print("=" * 60)
+    if verbose:
+        print("\n" + "=" * 60)
+        print("DATA SPLIT")
+        print("=" * 60)
 
-    print(f"Training samples:   {len(train):,}")
-    print(f"Validation samples: {len(val):,}")
-    print(f"Test samples:       {len(test):,}")
+        print(f"Training samples:   {len(train):,}")
+        print(f"Validation samples: {len(val):,}")
+        print(f"Test samples:       {len(test):,}")
 
-    print("\nData split completed successfully!")
+        print("\nData split completed successfully!")
 
     return train, val, test
 

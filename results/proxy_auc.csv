@@ -1,0 +1,7 @@
+target,test_prevalence,value
+Age 40 or older,0.48324671016255666,0.7820281905743154
+Age 60+,0.03804047329426075,0.9080118471249033
+Age under 30,0.11953997567179034,0.8466103213204441
+Baseline vs FTU score correlation (Pearson),,0.9998621566888113
+Baseline vs FTU decision agreement at threshold 0.5,,0.9994470861439788
+Baseline coefficient on standardized age,,0.027516557082614704

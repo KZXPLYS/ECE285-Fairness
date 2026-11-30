@@ -1,0 +1,25 @@
+target,feature,coefficient
+Age 40 or older,job_retired,3.9029284467425898
+Age 40 or older,job_student,-3.5016445868542556
+Age 40 or older,marital_single,-1.258455511926669
+Age 40 or older,marital_divorced,0.9844311337759741
+Age 40 or older,education_tertiary,-0.7477037458338234
+Age 40 or older,job_unknown,0.6808588021254568
+Age 40 or older,education_unknown,0.6686203777335475
+Age 40 or older,contact_telephone,0.5419121874574718
+Age 60+,job_retired,3.113640106250766
+Age 60+,marital_single,-1.5618957393743398
+Age 60+,job_services,-1.3229744383075766
+Age 60+,job_unemployed,-1.2252217380861739
+Age 60+,housing_yes,-1.0656915664665436
+Age 60+,job_student,-1.051058375840212
+Age 60+,month_nov,-0.9927752806699792
+Age 60+,default_yes,-0.955808822355991
+Age under 30,job_retired,-3.039734061661204
+Age under 30,job_student,2.746167833707481
+Age under 30,month_nov,-1.9515675077630625
+Age under 30,marital_divorced,-1.520900052016826
+Age under 30,month_aug,-1.510759266405855
+Age under 30,marital_single,1.263500104933389
+Age under 30,education_unknown,-0.5776189544366023
+Age under 30,marital_married,-0.5039626110702667
